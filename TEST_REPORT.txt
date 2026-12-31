@@ -1,0 +1,29 @@
+QR GENIUS - TEST REPORT
+Version: 0.2.0
+Date: 2026-12-31
+
+STATIC CHECKS
+[PASS] index.html, styles.css and app.js are present.
+[PASS] Privacy and terms pages are included.
+[PASS] Three language dictionaries: English, Portuguese and Spanish.
+[PASS] Five QR types implemented: URL, text, Wi-Fi, email and phone.
+[PASS] Color customization and four PNG output sizes are implemented.
+[PASS] PNG download action is implemented.
+[PASS] Wi-Fi password input is masked; open-network mode is supported.
+[PASS] URL validation is implemented.
+[PASS] Responsive layout rules are included.
+[PASS] No credentials, API keys, tokens or passwords are included.
+
+NOT YET VERIFIED
+[NOT RUN] Browser end-to-end generation and download.
+[NOT RUN] Scanning with physical Android/iOS devices.
+[NOT RUN] Production deployment and HTTPS checks.
+[NOT RUN] AdSense approval. No live advertising code is included.
+
+LIMITATIONS
+- QR library is loaded from cdnjs; internet access is required for the library.
+- Google Fonts are optional; system-font fallbacks are provided.
+- Replace/add the canonical production URL before indexing and advertising review.
+- Review privacy, consent and publisher requirements before enabling analytics or ads.
+
+This report contains no secrets, tokens or passwords.
