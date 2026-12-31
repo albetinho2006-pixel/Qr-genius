@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8fc"><meta name="description" content="Create beautiful free QR codes for websites, text, Wi-Fi, email and phone numbers. Customize colors and download PNG instantly.">
+<meta property="og:title" content="QR Genius — Free QR Code Generator"><meta property="og:description" content="Create beautiful, customizable QR codes in seconds. Free, private and no account required.">
+<title>QR Genius — Free QR Code Generator</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23315fce'/%3E%3Cpath fill='white' d='M12 12h17v17H12zm23 0h17v17H35zM12 35h17v17H12zm24 0h6v6h-6zm10 0h6v10h-6zm-10 11h10v6H36z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script defer src="app.js"></script></head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="mark"><i></i><i></i><i></i><i></i></span><span>QR<span>Genius</span></span></a><nav><a href="#generator" data-i18n="navCreate">Create QR</a><a href="#how" data-i18n="navHow">How it works</a><label class="sr" for="language">Language</label><select id="language" aria-label="Language"><option value="en">EN</option><option value="pt">PT</option><option value="es">ES</option></select></nav></header>
+<main>
+<section class="hero"><div class="eyebrow"><b></b><span data-i18n="eyebrow">FREE QR CODE GENERATOR</span></div><h1 data-i18n="headline">Make a QR code.<br><em>Make it yours.</em></h1><p data-i18n="subheadline">Create clean, custom QR codes for everyday moments. No account, no fuss.</p><div class="points"><span>✓ <i data-i18n="pointFree">Free to use</i></span><span>✓ <i data-i18n="pointPrivate">Private by design</i></span><span>✓ <i data-i18n="pointInstant">Ready in seconds</i></span></div></section>
+<section class="workspace" id="generator">
+<div class="card editor"><div class="card-title"><div><small data-i18n="stepOne">STEP 01</small><h2 data-i18n="detailsTitle">Choose your content</h2></div><b class="title-icon">✳</b></div>
+<div class="field"><label for="qrType" data-i18n="contentType">Content type</label><select id="qrType"><option value="url" data-i18n="typeUrl">Website or link</option><option value="text" data-i18n="typeText">Plain text</option><option value="wifi" data-i18n="typeWifi">Wi-Fi network</option><option value="email" data-i18n="typeEmail">Email</option><option value="phone" data-i18n="typePhone">Phone number</option></select></div>
+<div id="dynamicFields"></div><hr><div class="card-title compact"><div><small data-i18n="stepTwo">STEP 02</small><h2 data-i18n="customizeTitle">Make it yours</h2></div></div>
+<div class="colors"><div class="field"><label for="foreground" data-i18n="foreground">Code color</label><div class="color-control"><input id="foreground" type="color" value="#17233f"><span id="foregroundValue">#17233F</span></div></div><div class="field"><label for="background" data-i18n="background">Background</label><div class="color-control"><input id="background" type="color" value="#ffffff"><span id="backgroundValue">#FFFFFF</span></div></div></div>
+<div class="field"><label for="size" data-i18n="size">Download size</label><select id="size"><option value="256">256 × 256 px</option><option value="512" selected>512 × 512 px</option><option value="800">800 × 800 px</option><option value="1024">1024 × 1024 px</option></select></div>
+<button id="generate" class="primary"><span data-i18n="generate">Generate QR code</span><b>↗</b></button><p id="status" class="status" role="status" aria-live="polite"></p></div>
+<aside class="card preview"><div class="preview-head"><div><small data-i18n="stepThree">STEP 03</small><h2 data-i18n="previewTitle">Your QR code</h2></div><span id="readyPill" class="pill"><b></b><i data-i18n="waiting">Waiting for input</i></span></div>
+<div class="qr-area"><div class="qr-frame"><div id="qrcode"></div><div id="emptyState" class="empty"><div class="placeholder"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><strong data-i18n="previewHint">Your code will appear here</strong><small data-i18n="previewSub">Your preview appears after generation.</small></div></div></div>
+<p class="tip" data-i18n="scanNote">Tip: scan your QR code with a phone before sharing it.</p><button id="download" class="download" disabled><b>↓</b><span data-i18n="download">Download PNG</span></button><p class="privacy-note">◈ <span data-i18n="localNote">Your content stays in your browser. We don't store your QR data.</span></p></aside>
+</section>
+<div class="ad-slot" aria-label="Advertisement area"><span data-i18n="adLabel">ADVERTISEMENT</span></div>
+<section class="how" id="how"><div class="intro"><small data-i18n="whyLabel">MADE TO BE SIMPLE</small><h2 data-i18n="whyTitle">Everything you need.<br>Nothing you don't.</h2><p data-i18n="whyText">A thoughtful little tool for sharing information in a faster, smarter way.</p></div><div class="features">
+<article><b>01</b><i>✳</i><h3 data-i18n="featureOneTitle">Quick by nature</h3><p data-i18n="featureOneText">Build a QR code in a few clicks. No sign-up or complicated setup.</p></article>
+<article><b>02</b><i>⌘</i><h3 data-i18n="featureTwoTitle">Your data stays yours</h3><p data-i18n="featureTwoText">QR content is generated locally in your browser, not uploaded to our servers.</p></article>
+<article><b>03</b><i>↓</i><h3 data-i18n="featureThreeTitle">Ready to take away</h3><p data-i18n="featureThreeText">Download a crisp PNG for packaging, menus, posters or messages.</p></article></div></section>
+<section class="faq"><div class="intro"><small data-i18n="faqLabel">A FEW QUICK ANSWERS</small><h2 data-i18n="faqTitle">Good to know.</h2></div><div>
+<details><summary data-i18n="faqQ1">Are QR codes created here free?</summary><p data-i18n="faqA1">Yes. You can create and download QR codes without an account or subscription.</p></details>
+<details><summary data-i18n="faqQ2">Does QR Genius store my information?</summary><p data-i18n="faqA2">No. The QR content is processed in your browser. Avoid encoding sensitive information in QR codes you share publicly.</p></details>
+<details><summary data-i18n="faqQ3">Can I use the QR code for my business?</summary><p data-i18n="faqA3">Yes. You can use downloaded QR images for personal or business purposes. Test the code before printing or sharing.</p></details></div></section>
+</main>
+<footer><a class="brand" href="./"><span class="mark"><i></i><i></i><i></i><i></i></span><span>QR<span>Genius</span></span></a><small>© <span id="year"></span> QR Genius</small><nav><a href="privacy.html" data-i18n="privacy">Privacy</a><a href="terms.html" data-i18n="terms">Terms</a></nav></footer>
+</body></html>
