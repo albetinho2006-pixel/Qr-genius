@@ -1,5 +1,5 @@
 QR GENIUS - TEST REPORT
-Version: 0.2.0
+Version: 0.2.1
 Date: 2026-12-31
 
 STATIC CHECKS
@@ -11,6 +11,7 @@ STATIC CHECKS
 [PASS] PNG download action is implemented.
 [PASS] Wi-Fi password input is masked; open-network mode is supported.
 [PASS] URL validation is implemented.
+[PASS] Phone-number normalization and URL parsing edge cases were smoke-tested after the validation fix.
 [PASS] Responsive layout rules are included.
 [PASS] No credentials, API keys, tokens or passwords are included.
 
