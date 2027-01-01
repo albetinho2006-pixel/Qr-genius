@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://qr-genius-5ip.pages.dev/sitemap.xml
